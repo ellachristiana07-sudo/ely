@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Personal Profile Blog</title>
+
+<style>
+/* ===== GLOBAL STYLING ===== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#f2f2f7;
+  display:flex;
+  justify-content:center;
+  padding:40px;
+}
+
+/* MAIN CONTAINER */
+.container{
+  background:white;
+  width:95%;
+  max-width:1200px;
+  border-radius:30px;
+  padding:30px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* TOP MENU */
+.top-bar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:30px;
+}
+
+.menu{
+  background:#ffffffcc;
+  padding:10px 25px;
+  border-radius:30px;
+  display:flex;
+  gap:20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.menu a{
+  text-decoration:none;
+  color:#6a5acd;
+  font-weight:bold;
+}
+
+/* HERO IMAGE */
+.hero{
+  background:
+  linear-gradient(rgba(255,255,255,0.3), rgba(255,255,255,0.2)),
+  url("el.jpg") 
+  no-repeat center/cover;
+  height:350px;
+  border-radius:25px;
+  display:flex;
+  align-items:flex-end;
+  padding:30px;
+  color:#6a5acd;
+}
+
+.hero h1{
+  font-size:70px;
+  letter-spacing:3px;
+  color:#6a5acd;
+}
+
+.hero span{
+  font-size:20px;
+  color:#3b4cca;
+}
+
+/* BOTTOM SECTION */
+.bottom{
+  display:flex;
+  margin-top:30px;
+  gap:30px;
+}
+
+/* LEFT BOX */
+.left-box{
+  width:40%;
+  background:#ffffff;
+  padding:25px;
+  border-radius:20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.left-box h2{
+  color:#6a5acd;
+  margin-bottom:15px;
+}
+
+.left-box p{
+  font-size:14px;
+  line-height:1.6;
+}
+
+.button{
+  display:inline-block;
+  margin-top:20px;
+  padding:10px 20px;
+  background:#6a5acd;
+  color:white;
+  text-decoration:none;
+  border-radius:20px;
+}
+
+/* RIGHT BOX */
+.right-box{
+  width:60%;
+}
+
+.right-box h3{
+  color:#6a5acd;
+  margin-bottom:15px;
+}
+
+.news-item{
+  display:flex;
+  gap:15px;
+  margin-bottom:15px;
+  background:#ffffff;
+  padding:10px 15px;
+  border-radius:15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.news-item img{
+  width:60px;
+  height:60px;
+  border-radius:10px;
+}
+
+/* SUB-BOXES */
+.sub-box{
+  background:white;
+  padding:25px;
+  margin-top:30px;
+  border-radius:20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.sub-box h2{
+  color:#6a5acd;
+  margin-bottom:15px;
+}
+
+.sub-box p, .sub-box ul{
+  font-size:14px;
+  line-height:1.6;
+}
+
+.sub-box ul{
+  list-style:none;
+  padding-left:0;
+}
+
+.sub-box li{
+  margin-bottom:8px;
+}
+
+/* GALLERY */
+.gallery-section h3{
+  color:#3b4cca;
+  margin-bottom:10px;
+}
+
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(4, 1fr); /* 4 columns */
+  gap:15px;
+}
+
+.gallery-item{
+  text-align:center;
+}
+
+.gallery-item img{
+  width:100%;
+  height:150px; /* uniform height */
+  object-fit:cover;
+  border-radius:15px;
+}
+
+.gallery-item p{
+  font-size:12px;
+  margin-top:5px;
+  color:#6a5acd;
+  text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- TOP MENU -->
+  <div class="top-bar">
+    <div class="menu">
+      <a href="#me">Me</a>
+      <a href="#m">Music</a>
+<a href="#gal">Gallery</a>
+      <a href="#ci">Contact Info.</a>
+    </div>
+    <div style="color:#6a5acd; font-weight:bold;">
+      Welcome ✨
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <span>About Myself</span>
+      <h1>ELLA CHRISTIANA ALMOROTO</h1>
+    </div>
+  </div>
+
+  <!-- BOTTOM SECTION -->
+  <div class="bottom">
+
+    <div class="left-box" id="intro">
+      <h2>Introduction</h2>
+      <p>
+        Hi!!! My name is Ella Christiana C. Almoroto, a Grade 10 - Innovation student.
+      </p>
+      <a href="#" class="button">Know more about me</a>
+    </div>
+
+    <div class="right-box">
+      <h3>Highlights</h3>
+
+      <div class="news-item">
+        <img src="music.jpg">
+        <p>I love listening to music on my free time.</p>
+      </div>
+
+<div class="news-item">
+        <img src="c.png">
+        <p>I like watchingg shows/movies</p>
+      </div>
+
+<div class="news-item">
+        <img src="heart.jpg">
+        <p>I lovee bluee</p>
+      </div>
+
+         </div>
+
+  </div>
+
+  <!-- SUB-BOXES -->
+  <div class="sub-box" id="me">
+    <h2>About Me</h2>
+    <p>
+     I am Ella Christiana Calabia Almoroto
+ <p>
+     I am 15 years old
+ <p>
+     My birthday is on January 7,2011
+  </div>
+
+  <div class="sub-box">
+    <h2>Hobbies & Interests</h2>
+    <ul>
+      <li>I like binge watching shows/movies.</li>
+      <li>📸 Photography</li>
+      <li>I like dancing</li>
+    </ul>
+  </div>
+
+  <div class="sub-box" id="m">
+    <h2>Favorite Music 🎵</h2>
+    <ul>
+      <li>🎧 Favorite Girl by Justin Bieber - <a href="https://open.spotify.com/track/4nTjkWK590oBDcnIxTr1mI?si=2c4df5b4b16b4d89" target="_blank">Spotify</a></li>
+      <li>🎧 XXL by LANY -<a href="https://open.spotify.com/track/3l1grOhgJQG4E1E2MjfHWG?si=cc27820796614bf6" target="_blank">Spotify</a></li>
+
+<li>🎧 Come Inside Of My Heart by IV OF SPADES - <a href="https://open.spotify.com/track/48CiA3IjkNZiyl6S6UbPCy?si=7dad86d7975d4e16" target="_blank">Spotify</a></li>
+
+<li>🎧 24/7,365 by elijah woods - <a href="https://open.spotify.com/track/1aLQqpo08JwAhjohgu6I0v?si=d0f8bef20d8646dd" target="_blank">Spotify</a></li>
+
+<li>🎧 Naiilang by Le John - <a href="https://open.spotify.com/track/2NxnWXho1vkCkuBijDyYNK?si=3b5abe0962e344f2" target="_blank">Spotify</a></li>
+
+    </ul>
+  </div>
+
+  <div class="sub-box gallery-section" id="gal">
+    <h2>Gallery</h2>
+
+    <div class="gallery">
+      <div class="gallery-item"><img src="inno.jpg"><p>10-Innovation</p></div>
+      <div class="gallery-item"><img src="a2.jpg"><p>Picture with sibling ni Rowan</p></div>
+      <div class="gallery-item"><img src="p1.jpg"><p>1st Quarter hip-hop practices</p></div>
+      <div class="gallery-item"><img src="hm.jpg"><p>Homeless??</p></div>
+
+<div class="gallery-item"><img src="f1.jpg"><p>Family Day!!</p></div>
+      <div class="gallery-item"><img src="67.jpg"><p> 67 </p></div>
+      <div class="gallery-item"><img src="12.jpg"><p>Sleep well guyss!</p></div>
+      <div class="gallery-item"><img src="pr.jpg"><p>Practice for some1 apparentlyy</p></div>
+
+<div class="gallery-item"><img src="b1.jpg"><p>Friendsss</p></div>
+      <div class="gallery-item"><img src="pew.jpg"><p>pew pew</p></div>
+      <div class="gallery-item"><img src="g9.jpg"><p>Grade 9 Dance palabas</p></div>
+      <div class="gallery-item"><img src="prom.jpg"><p>Ethereal Prom  Night</p></div>
+
+<div class="gallery-item"><img src="r1.jpg"><p>My group in Science in Grade 6/7 676767</p></div>
+      <div class="gallery-item"><img src="r2.jpg"><p>Just found it funny</p></div>
+      <div class="gallery-item"><img src="r3.jpg"><p>Time where foundation day practices were done outside the school</p></div>
+      <div class="gallery-item"><img src="r4.jpg"><p>My tetris score</p></div>
+
+    </div>
+  </div>
+
+  <div class="sub-box" id="ci">
+    <h2>Contact Info</h2>
+<p>Facebook: Ella Almoroto </p>
+    <p>Email: ellachristiana07@email.com</p>
+    <p>Instagram: sekrettt </p>
+<p>Phone no.: 09677667767 </p>
+
+  </div>
+
+</div>
+
+</body>
+</html>
